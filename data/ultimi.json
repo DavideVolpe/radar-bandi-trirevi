@@ -1,48 +1,15 @@
 {
   "meta": {
-    "generato": "2026-11-30T16:52:31+00:00",
+    "generato": "2026-12-01T23:49:44+00:00",
     "finestra": [
-      "20/11/2026",
-      "30/11/2026"
+      "21/11/2026",
+      "01/12/2026"
     ],
-    "avvisi_scaricati": 124,
-    "opportunita": 3,
+    "avvisi_scaricati": 126,
+    "opportunita": 2,
     "nuove": 0
   },
   "record": [
-    {
-      "id": "ea417d06-af0b-4efc-a801-a44fe240177d",
-      "cig": "BDE54F4CAB",
-      "titolo": "Procedura aperta, svolta in modalità telematica, finalizzata all'affidamento di un appalto di servizi di supporto tecnico-operativo al Progetto di rafforzamento amministrativo dell'Area Interna Casentino e Valtiberina",
-      "descrizione": "Procedura aperta, svolta in modalità telematica, finalizzata all'affidamento di un appalto di servizi di supporto tecnico-operativo al Progetto di rafforzamento amministrativo dell'Area Interna Casentino e Valtiberina",
-      "ente": "UNIONE DEI COMUNI MONTANI DEL CASENTINO",
-      "cf_ente": "02095920514",
-      "natura": "servizi",
-      "cpv": [
-        "Servizi generali di consulenza gestionale"
-      ],
-      "tipologia_anac": "BANDI",
-      "momento": "gara",
-      "importo": 80696.5,
-      "luogo": "Arezzo",
-      "pubblicazione": "2026-11-20",
-      "scadenza": "2026-12-04",
-      "url": "https://pubblicitalegale.anticorruzione.it/bandi/ea417d06-af0b-4efc-a801-a44fe240177d",
-      "documenti": "https://start.toscana.it/tendering/tenders/048383-2026/view/detail/1",
-      "territorio": "ALTRO",
-      "profilo": "B",
-      "punteggio": 60,
-      "parole_chiave": [
-        "amministrativ",
-        "consulenza",
-        "consulenza gestionale",
-        "progetto",
-        "supporto"
-      ],
-      "attenzione": [],
-      "nuovo": false,
-      "prima_vista": "2026-11-20"
-    },
     {
       "id": "44dd7185-1dbb-4d25-8e00-7db097909aad",
       "cig": "BDF54FD61F",
