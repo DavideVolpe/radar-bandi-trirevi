@@ -1,15 +1,51 @@
 {
   "meta": {
-    "generato": "2026-12-04T05:55:40+00:00",
+    "generato": "2026-12-05T14:19:24+00:00",
     "finestra": [
-      "24/11/2026",
-      "04/12/2026"
+      "25/11/2026",
+      "05/12/2026"
     ],
-    "avvisi_scaricati": 148,
-    "opportunita": 2,
-    "nuove": 0
+    "avvisi_scaricati": 153,
+    "opportunita": 3,
+    "nuove": 1
   },
   "record": [
+    {
+      "id": "99b7703f-f3d3-4a04-ab38-e4f3da3de819",
+      "cig": "BE142F2670",
+      "titolo": "PROCEDURA APERTA EX ART.71 D.LGS 36/23 per l&#8217;affidamento, in 6 lotti, dell&#8217;incarico di servizi tecnici di progettazione PTFE, Esecutiva, DL, CSP per la riqualificazione di immobili siti nei comuni di Campobello di Mazara, Canicatt&#236; e Scicli CUP: G74F26000080007",
+      "descrizione": "Gara n.7501 Procedura Aperta servizi Tecnici",
+      "ente": "REGIONE SICILIANA",
+      "cf_ente": "80012000826",
+      "natura": "servizi",
+      "cpv": [
+        "Servizi di ingegneria",
+        "Servizi di ingegneria",
+        "Servizi di ingegneria",
+        "Servizi di consulenza in materia di sicurezza",
+        "Servizi di consulenza in materia di sicurezza",
+        "Servizi di consulenza in materia di sicurezza"
+      ],
+      "tipologia_anac": "BANDI",
+      "momento": "gara",
+      "importo": 754232.03,
+      "luogo": "Trapani",
+      "pubblicazione": "2026-12-04",
+      "scadenza": "2026-12-23",
+      "url": "https://pubblicitalegale.anticorruzione.it/bandi/99b7703f-f3d3-4a04-ab38-e4f3da3de819",
+      "documenti": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=7805",
+      "territorio": "TP",
+      "profilo": "B",
+      "punteggio": 45,
+      "parole_chiave": [
+        "consulenza"
+      ],
+      "attenzione": [
+        "importo oltre 300.000 €: verificare requisiti di fatturato"
+      ],
+      "nuovo": true,
+      "prima_vista": "2026-12-05"
+    },
     {
       "id": "44dd7185-1dbb-4d25-8e00-7db097909aad",
       "cig": "BDF54FD61F",
