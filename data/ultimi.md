@@ -1,5 +1,5 @@
 # Radar bandi PA – Trirevi / Vulpetti
-Finestra di pubblicazione 26/11/2026 → 06/12/2026 · aggiornato 06/12/2026 14:23 UTC · 1 opportunità
+Finestra di pubblicazione 27/11/2026 → 07/12/2026 · aggiornato 07/12/2026 16:56 UTC · 1 opportunità
 
 | Nuovo | Punti | Profilo | Territorio | Ente | Oggetto | Procedura | Importo | Scadenza | Link |
 |---|---|---|---|---|---|---|---|---|---|
