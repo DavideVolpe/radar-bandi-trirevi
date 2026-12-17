@@ -1,15 +1,46 @@
 {
   "meta": {
-    "generato": "2026-12-16T15:57:01+00:00",
+    "generato": "2026-12-17T11:39:21+00:00",
     "finestra": [
-      "06/12/2026",
-      "16/12/2026"
+      "07/12/2026",
+      "17/12/2026"
     ],
-    "avvisi_scaricati": 129,
-    "opportunita": 1,
+    "avvisi_scaricati": 143,
+    "opportunita": 2,
     "nuove": 1
   },
   "record": [
+    {
+      "id": "5c391310-1a7d-4c94-819d-963960ce4732",
+      "cig": "BE56FF42C5",
+      "titolo": "Procedura negoziata ai sensi dell'art. 50 comma 1 lett. e) del D. Lgs. 36/2023 per l'affidamento del servizio di predisposizione del Modello di Organizzazione, Gestione e Controllo ex- D. Lgs. 231/2001 della Fondazione Teatro Massimo.",
+      "descrizione": "Procedura negoziata ai sensi dell'art. 50 comma 1 lett. e) del D. Lgs. 36/2023 per l'affidamento del servizio di predisposizione del Modello di Organizzazione, Gestione e Controllo ex- D. Lgs. 231/2001 della Fondazione Teatro Massimo.",
+      "ente": "FONDAZIONE TEATRO MASSIMO",
+      "cf_ente": "00262030828",
+      "natura": "servizi",
+      "cpv": [
+        "Servizi generali di consulenza gestionale"
+      ],
+      "tipologia_anac": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+      "momento": "manifestazione",
+      "importo": 20000.0,
+      "luogo": "Palermo",
+      "pubblicazione": "2026-12-17",
+      "scadenza": "2027-01-11",
+      "url": "https://pubblicitalegale.anticorruzione.it/avvisi/5c391310-1a7d-4c94-819d-963960ce4732",
+      "documenti": "https://fondazioneteatromassimo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G03214",
+      "territorio": "SICILIA",
+      "profilo": "A+B",
+      "punteggio": 70,
+      "parole_chiave": [
+        "231/2001",
+        "consulenza",
+        "consulenza gestionale"
+      ],
+      "attenzione": [],
+      "nuovo": true,
+      "prima_vista": "2026-12-17"
+    },
     {
       "id": "108cf204-2888-413f-bbaf-a1e863ec94c5",
       "cig": "BE504E9D16",
@@ -42,7 +73,7 @@
         "tributari"
       ],
       "attenzione": [],
-      "nuovo": true,
+      "nuovo": false,
       "prima_vista": "2026-12-16"
     }
   ]
