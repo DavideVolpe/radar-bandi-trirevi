@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generato": "2026-12-17T11:39:21+00:00",
+    "generato": "2026-12-18T11:16:17+00:00",
     "finestra": [
-      "07/12/2026",
-      "17/12/2026"
+      "08/12/2026",
+      "18/12/2026"
     ],
-    "avvisi_scaricati": 143,
+    "avvisi_scaricati": 159,
     "opportunita": 2,
-    "nuove": 1
+    "nuove": 0
   },
   "record": [
     {
@@ -38,7 +38,7 @@
         "consulenza gestionale"
       ],
       "attenzione": [],
-      "nuovo": true,
+      "nuovo": false,
       "prima_vista": "2026-12-17"
     },
     {
