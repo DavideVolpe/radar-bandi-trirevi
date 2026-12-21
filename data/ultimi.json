@@ -1,15 +1,47 @@
 {
   "meta": {
-    "generato": "2026-12-20T10:47:14+00:00",
+    "generato": "2026-12-21T12:56:21+00:00",
     "finestra": [
-      "10/12/2026",
-      "20/12/2026"
+      "11/12/2026",
+      "21/12/2026"
     ],
-    "avvisi_scaricati": 151,
-    "opportunita": 2,
-    "nuove": 0
+    "avvisi_scaricati": 152,
+    "opportunita": 3,
+    "nuove": 1
   },
   "record": [
+    {
+      "id": "cf63cdee-b0cc-40f2-9692-a372353dcb18",
+      "cig": "BE58E61E71",
+      "titolo": "INVA - Assistenza fiscale/contabile",
+      "descrizione": "PROCEDURA DI GARA APERTA PER L’AFFIDAMENTO DEI SERVIZI DI ASSISTENZA FISCALE, AMMINISTRATIVA E CONTABILE E DI PREDISPOSIZIONE DEI BILANCI D'ESERCIZIO per In.Va. S.p.A.",
+      "ente": "INVA SPA",
+      "cf_ente": "00521690073",
+      "natura": "servizi",
+      "cpv": [
+        "Servizi di contabilità, revisione dei conti e servizi fiscali"
+      ],
+      "tipologia_anac": "BANDI",
+      "momento": "gara",
+      "importo": 350000.0,
+      "luogo": "Valle d'Aosta/Vallée d'Aoste",
+      "pubblicazione": "2026-12-21",
+      "scadenza": "2027-01-28",
+      "url": "https://pubblicitalegale.anticorruzione.it/bandi/cf63cdee-b0cc-40f2-9692-a372353dcb18",
+      "documenti": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1399210",
+      "territorio": "ALTRO",
+      "profilo": "A",
+      "punteggio": 50,
+      "parole_chiave": [
+        "assistenza fiscale",
+        "fiscale"
+      ],
+      "attenzione": [
+        "importo oltre 300.000 €: verificare requisiti di fatturato"
+      ],
+      "nuovo": true,
+      "prima_vista": "2026-12-21"
+    },
     {
       "id": "5c391310-1a7d-4c94-819d-963960ce4732",
       "cig": "BE56FF42C5",
