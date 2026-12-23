@@ -1,15 +1,45 @@
 {
   "meta": {
-    "generato": "2026-12-22T12:39:46+00:00",
+    "generato": "2026-12-23T12:16:14+00:00",
     "finestra": [
-      "12/12/2026",
-      "22/12/2026"
+      "13/12/2026",
+      "23/12/2026"
     ],
-    "avvisi_scaricati": 159,
-    "opportunita": 3,
-    "nuove": 0
+    "avvisi_scaricati": 180,
+    "opportunita": 4,
+    "nuove": 1
   },
   "record": [
+    {
+      "id": "da651113-1aa3-489e-b743-8426ba648a12",
+      "cig": "BE71CA5734",
+      "titolo": "Avviso di indagine di mercato, ai sensi dell'art. 50, c. 1, lett. b) del d.lgs. 36/2023, propedeutica all'affidamento dell'organizzazione dell'evento formativo nell'ambito del progetto PNES 2021/27, linea progettuale “Il genere al centro della cura",
+      "descrizione": "Avviso di indagine di mercato, ai sensi dell'art. 50, c. 1, lett. b) del d.lgs. 36/2023, propedeutica all'affidamento dell'organizzazione dell'evento formativo nell'ambito del progetto PNES 2021/27, linea progettuale “Il genere al centro della cura",
+      "ente": "AZIENDA SANITARIA PROVINCIALE RG",
+      "cf_ente": "01426410880",
+      "natura": "servizi",
+      "cpv": [
+        "Servizi di formazione professionale"
+      ],
+      "tipologia_anac": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+      "momento": "manifestazione",
+      "importo": 73770.49,
+      "luogo": "Ragusa",
+      "pubblicazione": "2026-12-23",
+      "scadenza": "2027-01-12",
+      "url": "https://pubblicitalegale.anticorruzione.it/avvisi/da651113-1aa3-489e-b743-8426ba648a12",
+      "documenti": "https://app1.websanity.it/MENU/trasparenza1.asp?ID_Serv=1000&sezione=9030&sottosezione=10903024",
+      "territorio": "SICILIA",
+      "profilo": "B",
+      "punteggio": 45,
+      "parole_chiave": [
+        "formazione",
+        "progetto"
+      ],
+      "attenzione": [],
+      "nuovo": true,
+      "prima_vista": "2026-12-23"
+    },
     {
       "id": "5c391310-1a7d-4c94-819d-963960ce4732",
       "cig": "BE56FF42C5",
