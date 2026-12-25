@@ -1,44 +1,15 @@
 {
   "meta": {
-    "generato": "2026-12-24T12:24:40+00:00",
+    "generato": "2026-12-25T12:10:30+00:00",
     "finestra": [
-      "14/12/2026",
-      "24/12/2026"
+      "15/12/2026",
+      "25/12/2026"
     ],
-    "avvisi_scaricati": 191,
+    "avvisi_scaricati": 180,
     "opportunita": 5,
-    "nuove": 1
+    "nuove": 0
   },
   "record": [
-    {
-      "id": "227dd77d-f34e-4ecc-8c18-e874f301a62c",
-      "cig": "BE790343DF",
-      "titolo": "Servizio di revisione legale dei conti e di certificazione della contabilità regolatoria ai sensi delle delibere ART n. 241/2025 e n. 124/2026, per il triennio 2027-2029",
-      "descrizione": "Servizio di revisione legale dei conti e di certificazione della contabilità regolatoria ai sensi delle delibere ART n. 241/2025 e n. 124/2026, per il triennio 2027-2029",
-      "ente": "CONCESSIONI AUTOSTRADALI VENETE - CAV S.P.A.",
-      "cf_ente": "03829590276",
-      "natura": "servizi",
-      "cpv": [
-        "Servizi di contabilità, revisione dei conti e servizi fiscali"
-      ],
-      "tipologia_anac": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-      "momento": "manifestazione",
-      "importo": 215000.0,
-      "luogo": "Venezia",
-      "pubblicazione": "2026-12-24",
-      "scadenza": "2027-01-15",
-      "url": "https://pubblicitalegale.anticorruzione.it/avvisi/227dd77d-f34e-4ecc-8c18-e874f301a62c",
-      "documenti": "https://cavspa-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01832",
-      "territorio": "ALTRO",
-      "profilo": "A",
-      "punteggio": 55,
-      "parole_chiave": [
-        "revisione legale"
-      ],
-      "attenzione": [],
-      "nuovo": true,
-      "prima_vista": "2026-12-24"
-    },
     {
       "id": "5c391310-1a7d-4c94-819d-963960ce4732",
       "cig": "BE56FF42C5",
@@ -134,6 +105,35 @@
       "attenzione": [],
       "nuovo": false,
       "prima_vista": "2026-12-16"
+    },
+    {
+      "id": "227dd77d-f34e-4ecc-8c18-e874f301a62c",
+      "cig": "BE790343DF",
+      "titolo": "Servizio di revisione legale dei conti e di certificazione della contabilità regolatoria ai sensi delle delibere ART n. 241/2025 e n. 124/2026, per il triennio 2027-2029",
+      "descrizione": "Servizio di revisione legale dei conti e di certificazione della contabilità regolatoria ai sensi delle delibere ART n. 241/2025 e n. 124/2026, per il triennio 2027-2029",
+      "ente": "CONCESSIONI AUTOSTRADALI VENETE - CAV S.P.A.",
+      "cf_ente": "03829590276",
+      "natura": "servizi",
+      "cpv": [
+        "Servizi di contabilità, revisione dei conti e servizi fiscali"
+      ],
+      "tipologia_anac": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+      "momento": "manifestazione",
+      "importo": 215000.0,
+      "luogo": "Venezia",
+      "pubblicazione": "2026-12-24",
+      "scadenza": "2027-01-15",
+      "url": "https://pubblicitalegale.anticorruzione.it/avvisi/227dd77d-f34e-4ecc-8c18-e874f301a62c",
+      "documenti": "https://cavspa-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01832",
+      "territorio": "ALTRO",
+      "profilo": "A",
+      "punteggio": 55,
+      "parole_chiave": [
+        "revisione legale"
+      ],
+      "attenzione": [],
+      "nuovo": false,
+      "prima_vista": "2026-12-24"
     },
     {
       "id": "cf63cdee-b0cc-40f2-9692-a372353dcb18",
