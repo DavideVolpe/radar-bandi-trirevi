@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generato": "2026-12-26T11:39:16+00:00",
+    "generato": "2026-12-27T11:46:04+00:00",
     "finestra": [
-      "16/12/2026",
-      "26/12/2026"
+      "17/12/2026",
+      "27/12/2026"
     ],
-    "avvisi_scaricati": 154,
-    "opportunita": 5,
+    "avvisi_scaricati": 137,
+    "opportunita": 4,
     "nuove": 0
   },
   "record": [
@@ -70,41 +70,6 @@
       "attenzione": [],
       "nuovo": false,
       "prima_vista": "2026-12-23"
-    },
-    {
-      "id": "108cf204-2888-413f-bbaf-a1e863ec94c5",
-      "cig": "BE504E9D16",
-      "titolo": "servizi di assistenza e consulenza tributaria e fiscale continuativa e supporto contabile/amministravo specialistico",
-      "descrizione": "servizi di assistenza e consulenza tributaria e fiscale continuativa e supporto contabile/amministravo specialistico",
-      "ente": "ACQUIRENTE UNICO",
-      "cf_ente": "05877611003",
-      "natura": "servizi",
-      "cpv": [
-        "Servizi fiscali"
-      ],
-      "tipologia_anac": "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI",
-      "momento": "altro",
-      "importo": 210000.0,
-      "luogo": "Roma",
-      "pubblicazione": "2026-12-16",
-      "scadenza": "2027-01-15",
-      "url": "https://pubblicitalegale.anticorruzione.it/avvisi/108cf204-2888-413f-bbaf-a1e863ec94c5",
-      "documenti": "https://gareappalti.acquirenteunico.it/PortaleAppalti/it/procedure/codice/G01642",
-      "territorio": "ALTRO",
-      "profilo": "A+B",
-      "punteggio": 60,
-      "parole_chiave": [
-        "consulenza",
-        "consulenza tributaria",
-        "contabil",
-        "fiscale",
-        "supporto",
-        "supporto contabile",
-        "tributari"
-      ],
-      "attenzione": [],
-      "nuovo": false,
-      "prima_vista": "2026-12-16"
     },
     {
       "id": "227dd77d-f34e-4ecc-8c18-e874f301a62c",
