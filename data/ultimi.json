@@ -1,46 +1,15 @@
 {
   "meta": {
-    "generato": "2026-12-27T11:46:04+00:00",
+    "generato": "2026-12-28T14:12:36+00:00",
     "finestra": [
-      "17/12/2026",
-      "27/12/2026"
+      "18/12/2026",
+      "28/12/2026"
     ],
-    "avvisi_scaricati": 137,
-    "opportunita": 4,
+    "avvisi_scaricati": 147,
+    "opportunita": 3,
     "nuove": 0
   },
   "record": [
-    {
-      "id": "5c391310-1a7d-4c94-819d-963960ce4732",
-      "cig": "BE56FF42C5",
-      "titolo": "Procedura negoziata ai sensi dell'art. 50 comma 1 lett. e) del D. Lgs. 36/2023 per l'affidamento del servizio di predisposizione del Modello di Organizzazione, Gestione e Controllo ex- D. Lgs. 231/2001 della Fondazione Teatro Massimo.",
-      "descrizione": "Procedura negoziata ai sensi dell'art. 50 comma 1 lett. e) del D. Lgs. 36/2023 per l'affidamento del servizio di predisposizione del Modello di Organizzazione, Gestione e Controllo ex- D. Lgs. 231/2001 della Fondazione Teatro Massimo.",
-      "ente": "FONDAZIONE TEATRO MASSIMO",
-      "cf_ente": "00262030828",
-      "natura": "servizi",
-      "cpv": [
-        "Servizi generali di consulenza gestionale"
-      ],
-      "tipologia_anac": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-      "momento": "manifestazione",
-      "importo": 20000.0,
-      "luogo": "Palermo",
-      "pubblicazione": "2026-12-17",
-      "scadenza": "2027-01-11",
-      "url": "https://pubblicitalegale.anticorruzione.it/avvisi/5c391310-1a7d-4c94-819d-963960ce4732",
-      "documenti": "https://fondazioneteatromassimo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G03214",
-      "territorio": "SICILIA",
-      "profilo": "A+B",
-      "punteggio": 70,
-      "parole_chiave": [
-        "231/2001",
-        "consulenza",
-        "consulenza gestionale"
-      ],
-      "attenzione": [],
-      "nuovo": false,
-      "prima_vista": "2026-12-17"
-    },
     {
       "id": "da651113-1aa3-489e-b743-8426ba648a12",
       "cig": "BE71CA5734",
