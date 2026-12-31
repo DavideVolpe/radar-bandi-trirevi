@@ -1,15 +1,46 @@
 {
   "meta": {
-    "generato": "2026-12-30T12:48:13+00:00",
+    "generato": "2026-12-31T13:03:13+00:00",
     "finestra": [
-      "20/12/2026",
-      "30/12/2026"
+      "21/12/2026",
+      "31/12/2026"
     ],
-    "avvisi_scaricati": 172,
-    "opportunita": 3,
-    "nuove": 0
+    "avvisi_scaricati": 183,
+    "opportunita": 4,
+    "nuove": 1
   },
   "record": [
+    {
+      "id": "9605e855-accf-4c96-8214-2d667f36b6f8",
+      "cig": "BE8D24C0B8",
+      "titolo": "AFFIDAMENTO DEL SERVIZIO DI GESTIONE CONSULENZA FISCALE, CONTABILE E TRIBUTARIA",
+      "descrizione": "AFFIDAMENTO DEL SERVIZIO DI GESTIONE CONSULENZA FISCALE, CONTABILE E TRIBUTARIA",
+      "ente": "HERMES SERVIZI METROPOLITANI SRL",
+      "cf_ente": "02338840800",
+      "natura": "servizi",
+      "cpv": [
+        "Servizi di consulenza fiscale"
+      ],
+      "tipologia_anac": "BANDI",
+      "momento": "gara",
+      "importo": 8200.0,
+      "luogo": "REGGIO DI CALABRIA",
+      "pubblicazione": "2026-12-31",
+      "scadenza": "2026-12-31",
+      "url": "https://pubblicitalegale.anticorruzione.it/bandi/9605e855-accf-4c96-8214-2d667f36b6f8",
+      "documenti": "https://hermesrc.acquistitelematici.it/tender-esiti/dettaglio/403",
+      "territorio": "ALTRO",
+      "profilo": "A",
+      "punteggio": 55,
+      "parole_chiave": [
+        "consulenza fiscale",
+        "fiscale",
+        "tributari"
+      ],
+      "attenzione": [],
+      "nuovo": true,
+      "prima_vista": "2026-12-31"
+    },
     {
       "id": "da651113-1aa3-489e-b743-8426ba648a12",
       "cig": "BE71CA5734",
